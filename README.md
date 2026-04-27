@@ -1,3 +1,5 @@
+## This project is a clone and modificiation from the original project sim for UW ENGR 521A AI/ML Engineering Project graduate school project. Because of the size of the file and the fact that updates to our need are done on the projects directly, it has been decided to republish through this page. All the structural work goes towards Project AirSim. New code as part of this repo will be correctly commented via feature branches accordingly.
+
 # Welcome to Project AirSim
 
 Project AirSim is a simulation platform for drones, robots, and other autonomous systems.
