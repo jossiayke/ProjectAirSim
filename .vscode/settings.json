@@ -4,5 +4,6 @@
   "python.formatting.provider": "black",
   "python.analysis.extraPaths": [
     "client/python"
-  ]
+  ],
+  "cmake.sourceDirectory": "/wsl.localhost/Ubuntu-24.04/home/jossy/projects/ProjectAirSim"
 }

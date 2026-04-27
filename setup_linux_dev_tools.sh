@@ -29,7 +29,7 @@ declare -A LLVM_VERSION_MAP=(
     ["18.04"]="11"
     ["20.04"]="13"
     ["22.04"]="13"
-    ["24.04"]="13"
+    ["24.04"]="18"
 )
 
 # Obtain the LLVM version that should be installed on the current system.
